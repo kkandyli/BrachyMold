@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydicom
+numpy
+scipy
+scikit-image
+trimesh
+manifold3d
+lxml
+pydantic
+pytest
+httpx

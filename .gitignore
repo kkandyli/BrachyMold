@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / Editors
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Temp / Exported artifacts
+*.stl
+*.3mf
+*.zip
+/tmp/
+
+# Local autosaved sessions & project exports
+backend/.sessions/
+*.bmold
